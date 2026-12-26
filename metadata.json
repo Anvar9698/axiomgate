@@ -1,0 +1,6 @@
+{
+  "name": "AxiomGate",
+  "description": "Financial business logic verification platform using formal constraint solving to catch refund, bonus, and payout exploits before deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

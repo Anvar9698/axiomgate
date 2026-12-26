@@ -1,0 +1,15 @@
+services:
+  axiomgate:
+    build: .
+    container_name: axiomgate
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - axiomgate_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  axiomgate_data:

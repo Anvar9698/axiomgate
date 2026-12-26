@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  :root {
+    --font-display: 'Manrope', system-ui, sans-serif;
+    --font-sans: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0b1117;
+    color: #e6edf3;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Subtle dark scrollbar for developer console tables & code views */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1117;
+}
+::-webkit-scrollbar-thumb {
+  background: #243041;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334358;
+}
+
+/* React Flow dark surface integration */
+.react-flow__controls button {
+  background-color: #111923;
+  color: #cbd5e1;
+  border-color: #243041;
+}
+.react-flow__controls button:hover {
+  background-color: #1c2836;
+}
+.react-flow__attribution {
+  display: none;
+}

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Build outputs & caches
+.next/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+*.tsbuildinfo
+server.js
+
+# Local runtime state (re-seeded automatically on server startup)
+data/
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
